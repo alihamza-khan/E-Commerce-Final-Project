@@ -7,7 +7,7 @@
 **Open this URL in your browser:**
 
 ```
-https://amazonserver.up.railway.app/cart?userId=guest
+https://the-ecommerce-server.up.railway.app/cart?userId=guest
 ```
 
 **✅ Success:** You see JSON like:
@@ -79,7 +79,7 @@ index.html
 
 **Fix:**
 
-1. Open: https://amazonserver.up.railway.app/cart?userId=guest
+1. Open: https://the-ecommerce-server.up.railway.app/cart?userId=guest
 2. Wait 30 seconds if it's loading
 3. Try adding to cart again
 
@@ -116,7 +116,7 @@ When everything works:
 
 **Backend:**
 
-- https://amazonserver.up.railway.app/cart?userId=guest
+- https://the-ecommerce-server.up.railway.app/cart?userId=guest
 
 **Test Page:**
 

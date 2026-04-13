@@ -59,7 +59,7 @@ Press F12 and look for:
 
 ### Check 3: Backend
 
-Open: https://amazonserver.up.railway.app/cart?userId=guest
+Open: https://the-ecommerce-server.up.railway.app/cart?userId=guest
 
 Should show your items in JSON format
 

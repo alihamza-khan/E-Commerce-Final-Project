@@ -7,7 +7,7 @@ Your frontend is now connected to your Railway backend!
 ### Backend URL
 
 ```
-https://amazonserver.up.railway.app
+https://the-ecommerce-server.up.railway.app
 ```
 
 ## 🧪 Test the Connection
@@ -34,13 +34,13 @@ Open these URLs in your browser:
 **Test Cart Endpoint:**
 
 ```
-https://amazonserver.up.railway.app/cart?userId=guest
+https://the-ecommerce-server.up.railway.app/cart?userId=guest
 ```
 
 **Test Products Endpoint:**
 
 ```
-https://amazonserver.up.railway.app/products
+https://the-ecommerce-server.up.railway.app/products
 ```
 
 You should see JSON responses!
@@ -58,7 +58,7 @@ You should see JSON responses!
 ### `config.js` - Updated to use Railway URL
 
 ```javascript
-const API_BASE_URL = "https://amazonserver.up.railway.app";
+const API_BASE_URL = "https://the-ecommerce-server.up.railway.app";
 ```
 
 ## 🚀 Deploy Your Frontend
@@ -96,7 +96,7 @@ npx vercel
 ### Still seeing "Offline mode"?
 
 **Check 1: Test Railway backend**
-Open: https://amazonserver.up.railway.app/cart?userId=guest
+Open: https://the-ecommerce-server.up.railway.app/cart?userId=guest
 
 Should show JSON, not error page.
 
@@ -122,7 +122,7 @@ Should show JSON, not error page.
 ❌ **"404 Not Found"**
 
 - Check if Railway deployment succeeded
-- Verify URL is correct: https://amazonserver.up.railway.app
+- Verify URL is correct: https://the-ecommerce-server.up.railway.app
 
 ### Backend not responding?
 
@@ -159,7 +159,7 @@ User Browser (Your Frontend)
         ↓
 Fetch POST to Railway
         ↓
-https://amazonserver.up.railway.app/cart/add
+https://the-ecommerce-server.up.railway.app/cart/add
         ↓
 MongoDB (stores data)
         ↓
@@ -200,9 +200,9 @@ Cart updates + persists!
 
 **Backend (Railway):**
 
-- API: https://amazonserver.up.railway.app
-- Cart: https://amazonserver.up.railway.app/cart?userId=guest
-- Products: https://amazonserver.up.railway.app/products
+- API: https://the-ecommerce-server.up.railway.app
+- Cart: https://the-ecommerce-server.up.railway.app/cart?userId=guest
+- Products: https://the-ecommerce-server.up.railway.app/products
 
 **Frontend (Local):**
 
@@ -217,7 +217,7 @@ To switch back to local backend:
 
 ```javascript
 // In config.js, comment Railway URL and uncomment local:
-// const API_BASE_URL = "https://amazonserver.up.railway.app";
+// const API_BASE_URL = "https://the-ecommerce-server.up.railway.app";
 const API_BASE_URL = "http://localhost:8000";
 ```
 
@@ -226,7 +226,7 @@ const API_BASE_URL = "http://localhost:8000";
 Keep Railway URL active:
 
 ```javascript
-const API_BASE_URL = "https://amazonserver.up.railway.app";
+const API_BASE_URL = "https://the-ecommerce-server.up.railway.app";
 ```
 
 ### Railway Free Tier Limits
@@ -240,7 +240,7 @@ const API_BASE_URL = "https://amazonserver.up.railway.app";
 1. **Test Railway backend:** Open test-railway.html
 2. **Check Railway logs:** Railway dashboard → Deployments
 3. **Check browser console:** F12 → Console tab
-4. **Verify URL:** https://amazonserver.up.railway.app/cart?userId=guest
+4. **Verify URL:** https://the-ecommerce-server.up.railway.app/cart?userId=guest
 
 ---
 
